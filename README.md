@@ -1,8 +1,10 @@
 # Classical Recital Player
 
+### ▶ [Play it live on the web](https://hardwaremack-prog.github.io/classical-recital-player/)
+
 "The Recital," a player for 31 classical pieces and old favorites. Each one is a MIDI file played in the browser on sampled instruments. There are no recordings.
 
-![Classical Recital Player screenshot](<Classical Recital Player - screenshot.png>)
+[![Classical Recital Player screenshot](<Classical Recital Player - screenshot.png>)](https://hardwaremack-prog.github.io/classical-recital-player/)
 
 ## What's in it
 
@@ -14,7 +16,9 @@
 
 ## Run it
 
-Download `classical-recital-player.html` and open it in your web browser. It works offline.
+Open **https://hardwaremack-prog.github.io/classical-recital-player/** on a phone, tablet or computer. Nothing to install.
+
+To keep it, download `classical-recital-player.html` and open it in your web browser. It works offline.
 
 ## Where the music comes from
 
